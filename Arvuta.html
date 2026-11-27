@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="et">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="Selle veebilehe abil saab õppida liitmist, lahutamist, korrutamist ja jagamist.">
+		<meta name="format-detection" content="telephone=no">
+		<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'">
+		<meta property="og:title" content="Arvuta!">
+		<meta property="og:descriptsion" content="Selle veebilehe abil saab õppida liitmist, lahutamist, korrutamist ja jagamist.">
+		<title>Arvuta!</title>
+		<link rel="icon" href="arvutaicon.png" type="image/png">
+		<link rel="stylesheet" href="arvuta.css">
+	</head>
+	<body>
+		<script src="arvuta2.js" defer></script>
+		<div class="keskele">
+			<h1>Arvuta!</h1>
+		</div>
+		<p id="kulastus">Siia ilmub, mitu külastust on sellel lehel sellel aastal toimunud</p>
+		<div class="keskele">
+			<p>Kui sa vajutad nuppu "START!", siis on sul minut aega vastata liitmise, lahutamise, korrutamise ja jagamise tehetele.<br>
+			Jagamise tehted jaguvad alati täpselt ja lahutamisel võib vastus olla negatiivne.<br>
+			Ja sellepärast, et korrutamine on vahepeal kahe kahekohalise arvuga,<br> 
+			siis saab iga korrutamise tehte lahendamise eest 3 punkti.<br>
+			Nii, et otsi klaviatuurilt ülesse miinusmärk ja klõpsa nuppu alustamiseks.</p>
+			<div class="vahe">
+				<button class="start" id="start">START!</button>
+				<h3 id="kussa">Siia ilmub küsimus.</h3>
+				<input autofocus type="number" inputmode="decimal" step = 1 class="sisestus" id="sisestus" placeholder="Vastus...">
+				<h3 id="oige-vale">Õige või vale?</h3>
+				<h3 id="skoor">Skoor: 0.</h3>
+				<h3 id="rekord">Siia ilmub rekord.</h3>
+				<button class="uus" id="uus">UUS MÄNG!</button>
+				<p>Ma õppisin alguses programeerimist <a href="https://scratch.mit.edu" target="_blank" rel="noopener noreferrer">Scratchis</a>. Soovitan kõigile!</p>
+				<br>
+				<br>
+				<footer>
+					<p>Selle veebilehe on teinud <strong>Matz529</strong>.</p>
+				<footer>
+			</div>
+		</div>
+		<noscript>
+			<p>Selle veebilehe normaalseks kasutamiseks on vaja lubada JavaScripti kasutamine brauseris.</p>
+		</noscript>
+		<script src="arvuta.js" defer></script>
+	</body>
+</html>
